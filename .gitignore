@@ -1,0 +1,60 @@
+# Python bytecode and caches
+__pycache__/
+**pycache**/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments and local metadata
+.env
+.venv/
+.venv-win/
+venv/
+env/
+pip-wheel-metadata/
+
+# Application and tool caches/downloads
+.cache/
+.downloads/
+Ultralytics/
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Thesis/report generation files
+thesis_report*.docx
+thesis_report*.pdf
+thesis_draft*.md
+manual_fix_list*.md
+final_quality_check*.md
+format_audit*.md
+style_audit*.md
+font_audit*.md
+final_check*.md
+ReportFormat*.docx
+friend_thesis*.docx
+project_info.md
+project_details_final.md
+thesis_rules*.md
+tools_md_to_docx.py
+tools_build_thesis*.py
+
+# Render/output folders
+render*/
+v*_full_render/
+rules_render/
+ghostwriter_images/
+
+# Optional large model files
+shape_predictor_68_face_landmarks.dat
+yolov8n.pt
+*.pt
+*.onnx
